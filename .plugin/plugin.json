@@ -1,0 +1,31 @@
+{
+  "name": "loomascale-meta-ad-library",
+  "displayName": "Meta Ad Library | LoomaScale",
+  "version": "1.0.0",
+  "description": "Research competitors' public Facebook and Instagram ads in the Meta Ad Library: copy, creatives, calls to action, and EU and UK reach, sourced from SearchApi (searchapi.io). Also searches Google and TikTok ads. No ad account needed. Includes Google Ads, Meta, TikTok, LinkedIn and Reddit Ads account tools once you connect an account. After your approval its tools can send conversions and customer lists, publish, delete, change ad spend, and change Search Console, Merchant Center and GA4 access.",
+  "author": {
+    "name": "LoomaScale",
+    "url": "https://loomascale.com"
+  },
+  "homepage": "https://loomascale.com",
+  "repository": "https://github.com/loomascale/loomascale-meta-ad-library",
+  "license": "MIT",
+  "keywords": [
+    "meta ad library",
+    "meta ads library",
+    "facebook ad library",
+    "facebook ads library",
+    "instagram ad library",
+    "meta ad library mcp",
+    "competitor ads",
+    "competitor ad research",
+    "facebook competitor ads",
+    "instagram competitor ads",
+    "ad spy",
+    "competitor analysis",
+    "facebook ads",
+    "instagram ads",
+    "meta ads"
+  ],
+  "logo": "./assets/icon.png"
+}

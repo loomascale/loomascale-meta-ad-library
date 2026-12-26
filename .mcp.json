@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "loomascale-meta-ad-library": {
+      "type": "http",
+      "url": "https://api.loomascale.com/mcp/adlibrary"
+    }
+  }
+}
